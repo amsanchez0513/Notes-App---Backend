@@ -1,0 +1,1 @@
+{"version":3,"file":"knex.providers.js","sourceRoot":"","sources":["../../../src/knex/knex.providers.ts"],"names":[],"mappings":";;AAIA,kDAOC;AATD,2CAAkD;AAElD,SAAgB,mBAAmB,CAAC,OAAoB;IACpD,OAAO;QACH;YACI,OAAO,EAAE,wBAAY;YACrB,QAAQ,EAAE,OAAO;SACpB;KACJ,CAAC;AACN,CAAC"}

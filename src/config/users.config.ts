@@ -1,0 +1,4 @@
+export default {
+    REFERRAL_CODE_FORMAT: 'KLKA',
+    REFERRAL_CODE_FORMAT_LENGTH: 9,
+};

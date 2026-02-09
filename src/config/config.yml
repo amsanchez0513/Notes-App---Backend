@@ -1,0 +1,19 @@
+app:
+  name: 'Notes Backend Server'
+  port: 3018
+
+  # NOTE: Make sure to put the port of your frontend app here, otherwise CORS will not work and you won't be able to make requests to the backend from the frontend
+  allowed_origins:
+    - 'https://localhost:5175'
+    - 'https://localhost:8066'
+
+  axios:
+    reject_unauthorized: false
+
+  db:
+    host: 'localhost'
+    user: 'root'
+    password: 'Klika123!'
+    name: 'notes_app'
+    timezone: 'UTC'
+    dialect: 'mysql2'

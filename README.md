@@ -1,4 +1,4 @@
-# Klika Backend Server (klika-backend)
+# Notes Backend Server (notes-server)
 
 
 #### Tech Stack
@@ -7,7 +7,7 @@
 #### How to setup
 ``` bash
 # clone
-$ git clone https://github.com/Klika-Tech-Team/klika-backend.git
+$ git clone https://github.com/amsanchez0513/Notes-App---Backend.git
 
 # install dependencies
 $ npm install
@@ -28,15 +28,3 @@ $ npm run start:prod
 # lint code
 $ npm run lint
 ```
-
-#### How to Contribute
-- Branching model
-    - Always base you branch from `master`
-    - Then PR the branch back to the base branch
-- Branch naming
-    - Branch names should be named on what is supposed to be done in it
-        - E.g. `dev-1234-add-login-functionality`
-- Make sure all tests are passing
-    - For all tests: `npm test`
-    - It is a good idea to follow TDD.
-    `npm run tdd` will watch your files and run tests to continuously report failing tests.
